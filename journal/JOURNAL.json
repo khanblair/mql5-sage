@@ -9984,5 +9984,18 @@
       "self-assessment",
       "mql5"
     ]
+  },
+  {
+    "id": "000b82001ef55c72",
+    "timestamp": "2026-12-18T14:50:45.821657+00:00",
+    "entry_type": "CRAWL",
+    "title": "Crawled 3 pages across 2 sections",
+    "body": "Crawl session complete. Added 3 pages and 62 knowledge chunks covering: Common Functions, List of MQL5 Functions. Knowledge base growing steadily.",
+    "tags": [
+      "common-functions",
+      "list-of-mql5-functions",
+      "crawl",
+      "mql5"
+    ]
   }
 ]

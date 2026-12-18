@@ -1,6 +1,16 @@
 # 📓 mql5-sage Journal
 
-> Append-only. Never deleted.
+> Append-only record of every crawl, query, and evolution session.
+
+---
+
+## 🕷️ CRAWL — 2026-12-18 14:50 UTC
+
+**Crawled 3 pages across 2 sections**
+
+Crawl session complete. Added 3 pages and 62 knowledge chunks covering: Common Functions, List of MQL5 Functions. Knowledge base growing steadily.
+
+*Tags: `common-functions` `list-of-mql5-functions` `crawl` `mql5`*
 
 ---
 
