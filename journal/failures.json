@@ -1,1 +1,268 @@
-[]
+[
+  {
+    "timestamp": "2026-12-20T19:52:52.009640+00:00",
+    "url": "https://www.mql5.com/en/docs",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:52.234624+00:00",
+    "url": "https://www.mql5.com/en/docs/basis",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:52.455863+00:00",
+    "url": "https://www.mql5.com/en/docs/trading",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:52.680197+00:00",
+    "url": "https://www.mql5.com/en/docs/indicators",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:52.905938+00:00",
+    "url": "https://www.mql5.com/en/docs/series",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:53.130356+00:00",
+    "url": "https://www.mql5.com/en/docs/event_handlers",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:53.353558+00:00",
+    "url": "https://www.mql5.com/en/docs/constants",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:53.581561+00:00",
+    "url": "https://www.mql5.com/en/docs/runtime",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:53.809481+00:00",
+    "url": "https://www.mql5.com/en/docs/predefined",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:54.033414+00:00",
+    "url": "https://www.mql5.com/en/docs/common",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:54.253349+00:00",
+    "url": "https://www.mql5.com/en/docs/array",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:54.475294+00:00",
+    "url": "https://www.mql5.com/en/docs/math",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:54.696056+00:00",
+    "url": "https://www.mql5.com/en/docs/strings",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:54.921236+00:00",
+    "url": "https://www.mql5.com/en/docs/convert",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:55.149067+00:00",
+    "url": "https://www.mql5.com/en/docs/dateandtime",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:55.374457+00:00",
+    "url": "https://www.mql5.com/en/docs/account",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:55.595675+00:00",
+    "url": "https://www.mql5.com/en/docs/check",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:55.819002+00:00",
+    "url": "https://www.mql5.com/en/docs/marketinformation",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:56.041045+00:00",
+    "url": "https://www.mql5.com/en/docs/chart_operations",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:56.263333+00:00",
+    "url": "https://www.mql5.com/en/docs/customind",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:56.486236+00:00",
+    "url": "https://www.mql5.com/en/docs/objects",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:56.707109+00:00",
+    "url": "https://www.mql5.com/en/docs/files",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:56.934755+00:00",
+    "url": "https://www.mql5.com/en/docs/globals",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:57.158791+00:00",
+    "url": "https://www.mql5.com/en/docs/network",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:57.380511+00:00",
+    "url": "https://www.mql5.com/en/docs/matrix",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:57.605092+00:00",
+    "url": "https://www.mql5.com/en/docs/calendar",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:57.825189+00:00",
+    "url": "https://www.mql5.com/en/docs/customsymbols",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:58.053503+00:00",
+    "url": "https://www.mql5.com/en/docs/signals",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:58.275813+00:00",
+    "url": "https://www.mql5.com/en/docs/standardlibrary",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:58.502074+00:00",
+    "url": "https://www.mql5.com/en/docs/optimization_frames",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:58.725549+00:00",
+    "url": "https://www.mql5.com/en/docs/eventfunctions",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:58.946366+00:00",
+    "url": "https://www.mql5.com/en/docs/opencl",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:59.171451+00:00",
+    "url": "https://www.mql5.com/en/docs/database",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:59.399731+00:00",
+    "url": "https://www.mql5.com/en/docs/directx",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:59.624378+00:00",
+    "url": "https://www.mql5.com/en/docs/python_metatrader5",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:52:59.850558+00:00",
+    "url": "https://www.mql5.com/en/docs/onnx",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:53:00.074025+00:00",
+    "url": "https://www.mql5.com/en/docs/migration",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  },
+  {
+    "timestamp": "2026-12-20T19:53:00.299707+00:00",
+    "url": "https://www.mql5.com/en/docs/function_indices",
+    "error_type": "FETCH_ERROR",
+    "message": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "context": ""
+  }
+]
