@@ -2,7 +2,7 @@
   "page_count": 827,
   "chunk_count": 4508,
   "query_count": 6,
-  "journal_count": 851,
+  "journal_count": 852,
   "coverage_pct": 100,
   "total_sections": 37,
   "sections_with_pages": 37,
@@ -45,21 +45,8 @@
     "migration": 3,
     "function_indices": 1
   },
-  "last_updated": "2026-12-24 21:22 UTC",
+  "last_updated": "2026-12-25 06:37 UTC",
   "journal": [
-    {
-      "id": "000b82001ef55c72",
-      "timestamp": "2026-12-18T14:50:45.821657+00:00",
-      "entry_type": "CRAWL",
-      "title": "Crawled 3 pages across 2 sections",
-      "body": "Crawl session complete. Added 3 pages and 62 knowledge chunks covering: Common Functions, List of MQL5 Functions. Knowledge base growing steadily.",
-      "tags": [
-        "common-functions",
-        "list-of-mql5-functions",
-        "crawl",
-        "mql5"
-      ]
-    },
     {
       "id": "9e1398a132f0ef3b",
       "timestamp": "2026-12-18T15:09:30.108302+00:00",
@@ -279,6 +266,18 @@
     {
       "id": "1d00bd77a40c3b06",
       "timestamp": "2026-12-24T21:22:10.003613+00:00",
+      "entry_type": "EVOLUTION",
+      "title": "Evolution — 827 pages · 4508 chunks · 100% coverage",
+      "body": "Evolution session. 827 pages, 4508 chunks, 6 queries. Coverage: 100% of MQL5 docs sections.",
+      "tags": [
+        "evolution",
+        "self-assessment",
+        "mql5"
+      ]
+    },
+    {
+      "id": "612270018d99066f",
+      "timestamp": "2026-12-25T06:37:35.148514+00:00",
       "entry_type": "EVOLUTION",
       "title": "Evolution — 827 pages · 4508 chunks · 100% coverage",
       "body": "Evolution session. 827 pages, 4508 chunks, 6 queries. Coverage: 100% of MQL5 docs sections.",
