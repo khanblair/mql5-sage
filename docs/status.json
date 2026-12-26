@@ -2,7 +2,7 @@
   "page_count": 827,
   "chunk_count": 4508,
   "query_count": 6,
-  "journal_count": 854,
+  "journal_count": 855,
   "coverage_pct": 100,
   "total_sections": 37,
   "sections_with_pages": 37,
@@ -45,20 +45,8 @@
     "migration": 3,
     "function_indices": 1
   },
-  "last_updated": "2026-12-25 21:24 UTC",
+  "last_updated": "2026-12-26 06:21 UTC",
   "journal": [
-    {
-      "id": "38782b3a9b723645",
-      "timestamp": "2026-12-19T05:30:56.350972+00:00",
-      "entry_type": "EVOLUTION",
-      "title": "Evolution — 827 pages · 4508 chunks · 100% coverage",
-      "body": "Evolution session. 827 pages, 4508 chunks, 6 queries. Coverage: 100% of MQL5 docs sections.",
-      "tags": [
-        "evolution",
-        "self-assessment",
-        "mql5"
-      ]
-    },
     {
       "id": "0aace7eb2aa7d276",
       "timestamp": "2026-12-19T14:25:24.853519+00:00",
@@ -278,6 +266,18 @@
     {
       "id": "5f3011bcbe71498b",
       "timestamp": "2026-12-25T21:24:08.607109+00:00",
+      "entry_type": "EVOLUTION",
+      "title": "Evolution — 827 pages · 4508 chunks · 100% coverage",
+      "body": "Evolution session. 827 pages, 4508 chunks, 6 queries. Coverage: 100% of MQL5 docs sections.",
+      "tags": [
+        "evolution",
+        "self-assessment",
+        "mql5"
+      ]
+    },
+    {
+      "id": "abc8cb9d4ceaf466",
+      "timestamp": "2026-12-26T06:21:38.033859+00:00",
       "entry_type": "EVOLUTION",
       "title": "Evolution — 827 pages · 4508 chunks · 100% coverage",
       "body": "Evolution session. 827 pages, 4508 chunks, 6 queries. Coverage: 100% of MQL5 docs sections.",
